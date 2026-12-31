@@ -1,8 +1,50 @@
-<html>
-  <head>
-    <title>Placeholder</title>
-  </head>
-  <body>
-    <p>test</p>
-  </body>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./index_files/style.css">
+  <title>Incredible Construction</title>
+</head>
+<body>
+  <header>
+    <div class="container" style="background-color: #bbbbbb">
+      <a class="top_left" href="./index.html">
+        <img src="./src/Icon.png" width="30" height="30" alt="Incredible Construction">
+        <span>Incredible Construction</span>
+      </a>
+      <nav class="top_right">
+        <a href="./index.html">Main</a>
+        <a href="./pages/modifications.html">Modifications</a>
+        <a>Server</a>
+      </nav>
+    </div>
+  </header>
+
+  <center>
+    <h2><i>incredible construction</i></h2>
+    <p>Play Incredible Beatboxing Modifications for free now!</p>
+    <br>
+    <section>
+      <img src="./src/incredible.png" alt="Incredible">
+    </section>
+    <br>
+    <div>
+      <button id="modifications" onclick="window.location.href='./pages/modifications.html'">Modifications</button>
+      <button id="server">Salvation</button>
+    </div>
+    <footer>
+      <h4>Incredible contruction; PROVIDING SALVATION</h4>
+    </footer>
+    <audio loop id="audiothing">
+      <source src="./src/audio/lostandalone.mp3" type="audio/mpeg">
+    </audio>
+  </center>
+
+  <script>
+    document.addEventListener("click", function () {
+      document.getElementById("audiothing").play();
+    });
+  </script>
+</body>
 </html>

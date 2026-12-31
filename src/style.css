@@ -1,0 +1,56 @@
+html {
+  color: white;
+  background-color: #222222;
+}
+
+.container {
+  position: relative;
+  vertical-align: middle;
+  margin: auto;
+  background-color: #bbbbbb;
+}
+
+.top_right {
+  position: absolute;
+  top: 8px;
+  right: 16px;
+  font-size: 18px;
+}
+
+.top_left {
+  position: absolute;
+  top: 8px;
+  left: 16px;
+  font-size: 18px;
+}
+
+#server {
+  position: absolute;
+  margin: auto;
+  right: 16px;
+  font-size: 18px;
+}
+
+#modifications {
+  position: absolute;
+  margin: auto;
+  left: 16px;
+  font-size: 18px;
+}
+
+/*
+     FILE ARCHIVED ON 11:33:43 Nov 15, 2024 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 18:34:35 Dec 30, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+*/
+/*
+playback timings (ms):
+  capture_cache.get: 0.285
+  load_resource: 561.748
+  Locations.resolve: 329.337
+  PetaboxLoader3.datanode: 104.47 (2)
+  loaddict: 206.462
+*/
